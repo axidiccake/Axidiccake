@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey there! I’m Axidiccake 🚀
+I’m teaching myself Python and documenting my learning journey here.
+I believe the best way to learn is to build, break things, and build again.
 
-<!--
-**axidiccake/Axidiccake** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**What you’ll find in my repos:**
+- 📚 Notes and exercises from courses I’ve taken
+- 🛠️ Small projects I’ve made while learning (games, scripts, web apps)
+- 🌈 Lots of trial, error, and growth
 
-Here are some ideas to get you started:
+**What I’m currently learning:**
+- Python basics (functions, OOP, file handling)
+- Git & GitHub
+- How to turn an idea into real code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Feel free to browse, leave feedback, or say hi!
